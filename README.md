@@ -1,4 +1,4 @@
-# Cinematic AI Studio · Phase 1.5
+# Cinematic AI Studio · Phase 1.6
 
 [Download the 12-second sample](examples/demo.mp4) to see the result first. On GitHub, select **Download raw file**. This silent, made-up example shows how a freight bill can rise by 30%. FFmpeg creates the moving grain. Remotion draws the titles, schematic route, bars, counter, captions, fades and camera motion.
 
@@ -34,6 +34,31 @@ Open **demo.json** in a text editor. Change the first title inside the quotation
 - A title uses a generated MP4. Leave grain.mp4 in place. The public folder is disposable and gets overwritten. Keep originals elsewhere.
 - A map uses x and y fractions measured from the top left. Keep points away from the edges. A chart takes 2–6 positive bars. A stat takes a nonnegative integer and unit. Check that captions match any changed values.
 - If validation fails, read the field path and restore the last edit. If Docker reports permission denied, make data writable by the container user (UID 1000 on Linux). If download fails, check connectivity and retry. A previous latest.mp4 may remain after an error.
+
+## Standalone Linux worker for limited disk space
+
+This alternative runs the 12-second demo without a host Node install or any online AI service. Use a Linux machine with Docker Engine, Compose v2, Bash, Python 3 and flock. The initial build needs internet, free disk for temporary build layers, and about 2 GB available in /dev/shm. Plan for extra memory during rendering. On VFS hosts Docker makes full copies of the image at startup.
+
+From the project folder run these commands one at a time.
+
+```sh
+scripts/build-compact.sh
+scripts/run-compact.sh
+```
+
+Open **data/compact.mp4** after Ready. Repeat just the second command to recover after a shutdown. Rebuild after editing demo.json or the code. The worker has no network access. It restores compressed dependencies to a temporary memory filesystem on each start. The launcher copies out the movie and removes the stopped container. Checkpoints and media remain in the Docker volume **cinematic-compact_output**. Keep this volume and avoid deleting volumes when cleaning up.
+
+The build flattens a trusted local Dockerfile export into one image. Use only your own export. On very small VFS hosts the original build cache can crowd out the runtime. Check `docker buildx du --verbose` and `df -h`. Only reclaim identified, unused build caches for this project. On the test machine we reclaimed the project’s redundant build layers between export and import. For that split procedure, use the following in place of the build script.
+
+```sh
+docker build --output type=tar,dest=/dev/shm/studio-runtime.tar .
+# Review project cache usage here before importing.
+TMPDIR=/dev/shm scripts/import-compact.sh /dev/shm/studio-runtime.tar
+```
+
+Remove the temporary export after import. A corporate proxy can supply its public CA with the Docker build option `--secret id=proxy_ca,src=/path/to/ca.crt`.
+
+For n8n, import **n8n-compact.json** after building on the worker. Select your SSH private key credential in Render, replace /opt/cinematic-ai-studio with the actual project folder and click **Execute Workflow**. Use a restricted account with permission to run the launcher. Verify code 0 and Ready in the SSH output. The video stays on the worker. No automatic scheduling is enabled.
 
 ## Linux worker and tests
 
