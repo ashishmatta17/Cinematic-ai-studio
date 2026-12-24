@@ -1,8 +1,23 @@
-# Cinematic AI Studio · Phase 1
+# Cinematic AI Studio · Phase 1.5
 
 [Download the 12-second sample](examples/demo.mp4) to see the result first. On GitHub, select **Download raw file**. This silent, made-up example shows how a freight bill can rise by 30%. FFmpeg creates the moving grain. Remotion draws the titles, schematic route, bars, counter, captions, fades and camera motion.
 
-## Make your first video
+## One-minute film
+
+[Download The voyage of a crate](examples/minute.mp4) and choose **Download raw file** on GitHub. This silent 1080p example uses fictional numbers to explain why a freight rate increase affects the total price by a smaller percentage.
+
+To make your own copy with Docker Desktop running, extract the project ZIP first. Double-click **Make Film.cmd** on Windows or **Make Film.command** on Mac. The first run builds the worker and may take several minutes. If your computer blocks the launcher, use the two commands below from the extracted folder in Terminal or PowerShell.
+
+```sh
+mkdir data
+docker compose run --build --rm worker npm --prefix /home/node run demo -- minute.json
+```
+
+Skip mkdir if data already exists. Wait for **Ready** before opening data/latest.mp4. Edit minute.json to change this film. A new launch rebuilds the image when the plan changes. If you interrupt a render, launch again. The worker reuses completed assets, restarts the unfinished stage and keeps the previous video until the replacement is ready. It needs a new launch after a power loss.
+
+For a Linux worker with the dependencies below, use `npm run demo -- minute.json`. For Docker troubleshooting, `docker build --build-arg VERIFY_RENDER=1 -t studio-test .` exercises the short render inside the build and discards its temporary media. A separate container launch still needs free space, especially with Docker’s VFS storage driver.
+
+## Make the 12-second demo
 
 Use a computer with Docker Desktop running in Linux container mode. Download the branch as a ZIP, extract it and open a terminal in the folder containing compose.yaml. Run each line in order.
 
