@@ -2,6 +2,6 @@ services:
   worker:
     build: .
     volumes:
-      - ./data:/studio/data
-      - ./demo.json:/studio/demo.json:ro
+      - ./data:/home/node/data
+      - ./demo.json:/home/node/demo.json:ro
     shm_size: 1gb
