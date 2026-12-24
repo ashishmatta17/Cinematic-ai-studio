@@ -36,6 +36,7 @@ const scene = z.discriminatedUnion("kind", [
 ]);
 export const project = z
   .object({
+    credit: label.optional(),
     fps: z.int().min(24).max(60),
     width: z.int().min(640).max(3840).multipleOf(2),
     budgetCents: z.int().nonnegative(),

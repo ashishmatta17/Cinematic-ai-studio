@@ -1,6 +1,20 @@
-# Cinematic AI Studio · Phase 1.6
+# Cinematic AI Studio · Phase 2.1
 
 [Download the 12-second sample](examples/demo.mp4) to see the result first. On GitHub, select **Download raw file**. This silent, made-up example shows how a freight bill can rise by 30%. FFmpeg creates the moving grain. Remotion draws the titles, schematic route, bars, counter, captions, fades and camera motion.
+
+## Turn research notes into a documentary draft
+
+[Read the timed script](examples/census-review.txt) or [download the 48-second preview](examples/census.mp4). This example uses the [U.S. Census Bureau’s 2020 results](https://www.census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html). The U.S. count covers the 50 states and D.C. Puerto Rico is reported separately.
+
+With the Linux setup below, run `npm run plan`. The command prints the location of **review.txt** and the exact command to render a silent preview. Read the review before rendering. Each plan gets its own folder under data/plans. Identical inputs regenerate the same files, so keep edits in a separate copy.
+
+1. Copy **research.json** to **data/my-story.json**. Replace the title, question and notes. Each note compares two positive whole counts up to nine digits. Use matching period labels in chronological order and the same units. For instance, compare customer counts across two years.
+2. Record the publisher, publication date, HTTPS link and source ID. Include a short excerpt containing both counts. Use the same source ID in the note. The planner selects notes with the requested topic in file order, ignoring letter case.
+3. Run `npm run plan -- data/my-story.json`. Check the calculations, source links, units, dates, context and wording in **review.txt**. Read the narration aloud. Timing is an estimate based on words per minute.
+4. To revise narration, copy **draft.json** from that plan folder to **data/edit.json**. Change only the narration lines. Run `npm run plan -- data/my-story.json data/edit.json`. Review the new output. Revisions adjust timing. The original captions and facts stay fixed. To change them, edit the input notes and regenerate.
+5. Run the printed render command. The movie appears at **data/latest.mp4**. It is silent. Recording and publication are separate steps.
+
+The local planner uses templates and arithmetic. You supply the research. It checks numeric matches in excerpts but cannot authenticate sources, validate interpretation or detect all misleading rewrites. Check the original publications before recording. The generated **research.json** contains evidence and a timed script. **film.json** feeds Remotion. **editor-request.json** previews a possible future AI editing request. No requests are sent and no keys are used. Keep these files private if your inputs are sensitive.
 
 ## One-minute film
 

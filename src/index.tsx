@@ -61,7 +61,7 @@ function Film({ film }: { film: Project }) {
                   color: "#ffca79",
                 }}
               >
-                FIELD NOTES　 /　 ILLUSTRATIVE EXAMPLE{" "}
+                FIELD NOTES　 /　 {film.credit ?? "ILLUSTRATIVE EXAMPLE"}
                 <span style={{ float: "right" }}>
                   {String(i + 1).padStart(2, "0")}
                 </span>

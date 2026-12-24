@@ -1,0 +1,48 @@
+{
+  "title": "One decade, two directions",
+  "question": "Did the U.S. and Puerto Rico both grow from 2010 to 2020?",
+  "topic": "resident population",
+  "wordsPerMinute": 135,
+  "sources": [
+    {
+      "id": "census",
+      "publisher": "U.S. Census Bureau",
+      "date": "2021-04-26",
+      "url": "https://www.census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html"
+    }
+  ],
+  "notes": [
+    {
+      "source": "census",
+      "topic": "resident population",
+      "heading": "The national count",
+      "subject": "The U.S. resident population",
+      "context": "The national count covers the 50 states and Washington, D.C.",
+      "before": {
+        "label": "2010",
+        "value": 308745538
+      },
+      "after": {
+        "label": "2020",
+        "value": 331449281
+      },
+      "excerpt": "The resident population of the United States on April 1, 2020, was 331,449,281. […] The resident population increased by 22,703,743 or 7.4% from 308,745,538 in 2010."
+    },
+    {
+      "source": "census",
+      "topic": "resident population",
+      "heading": "Puerto Rico",
+      "subject": "Puerto Rico’s resident population",
+      "context": "The Census Bureau reports Puerto Rico separately.",
+      "before": {
+        "label": "2010",
+        "value": 3725789
+      },
+      "after": {
+        "label": "2020",
+        "value": 3285874
+      },
+      "excerpt": "Puerto Rico’s resident population was 3,285,874, down 11.8% from 3,725,789 in the 2010 Census."
+    }
+  ]
+}
