@@ -1,0 +1,113 @@
+{
+  "fps": 24,
+  "width": 1920,
+  "budgetCents": 0,
+  "retries": 1,
+  "scenes": [
+    {
+      "kind": "title",
+      "title": "The voyage of a crate",
+      "seconds": 5,
+      "footage": "grain.mp4",
+      "caption": "How can a 30% jump in freight add just 3% to a shipment’s cost?"
+    },
+    {
+      "kind": "map",
+      "title": "One crate of lamps",
+      "seconds": 5,
+      "from": { "name": "New York", "x": 0.18, "y": 0.68 },
+      "to": { "name": "London", "x": 0.82, "y": 0.4 },
+      "caption": "Follow a fictional importer shipping ten lamps to London."
+    },
+    {
+      "kind": "stat",
+      "title": "The factory bill",
+      "seconds": 5,
+      "value": 450,
+      "unit": " USD",
+      "caption": "The importer pays $45 per lamp before shipping."
+    },
+    {
+      "kind": "chart",
+      "title": "Two costs, one crate",
+      "seconds": 5,
+      "bars": [
+        { "label": "Goods", "value": 450 },
+        { "label": "Freight", "value": 50 }
+      ],
+      "caption": "We’ll count only goods and freight. The carrier charges $50."
+    },
+    {
+      "kind": "stat",
+      "title": "Cost per lamp on arrival",
+      "seconds": 5,
+      "value": 50,
+      "unit": " USD",
+      "caption": "Divide the $500 total by ten lamps."
+    },
+    {
+      "kind": "chart",
+      "title": "Then freight rates rise",
+      "seconds": 5,
+      "bars": [
+        { "label": "Before", "value": 50 },
+        { "label": "After", "value": 65 }
+      ],
+      "caption": "The same crossing now costs $65 per crate."
+    },
+    {
+      "kind": "stat",
+      "title": "Increase in freight",
+      "seconds": 5,
+      "value": 30,
+      "unit": "%",
+      "caption": "The extra $15 is 30% of the original $50 freight bill."
+    },
+    {
+      "kind": "chart",
+      "title": "The importer’s total bill",
+      "seconds": 5,
+      "bars": [
+        { "label": "Before", "value": 500 },
+        { "label": "After", "value": 515 }
+      ],
+      "caption": "The lamps still cost $450. Only freight has changed."
+    },
+    {
+      "kind": "stat",
+      "title": "Increase in total cost",
+      "seconds": 5,
+      "value": 3,
+      "unit": "%",
+      "caption": "That same $15 is just 3% of the original $500 total."
+    },
+    {
+      "kind": "chart",
+      "title": "Why the gap?",
+      "seconds": 5,
+      "bars": [
+        { "label": "Goods %", "value": 90 },
+        { "label": "Freight %", "value": 10 }
+      ],
+      "caption": "Freight accounted for only a tenth of the original bill."
+    },
+    {
+      "kind": "stat",
+      "title": "Extra cost per lamp",
+      "seconds": 5,
+      "value": 150,
+      "unit": "¢",
+      "caption": "Across ten lamps, the importer pays $1.50 more for each one."
+    },
+    {
+      "kind": "chart",
+      "title": "Which bill went up?",
+      "seconds": 5,
+      "bars": [
+        { "label": "Freight %", "value": 30 },
+        { "label": "Total %", "value": 3 }
+      ],
+      "caption": "To judge a price shock, ask what share of the bill it affects."
+    }
+  ]
+}

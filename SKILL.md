@@ -1,0 +1,10 @@
+---
+name: documentary-demo
+description: Build and verify a short offline documentary from a validated scene plan.
+---
+
+1. Start with demo.json. Duplicate it as data/story.json after creating data/. Keep the sample disclaimer for hypothetical numbers. Check the calculation and sources before scripting real claims.
+2. Arrange scenes in playback order. Choose one visual per idea. Use title for the opening, map for a schematic connection, chart for comparison and stat for the takeaway. Keep text short. Allow at least three seconds per scene.
+3. Keep budgetCents at zero. Run npm test then npm run demo -- data/story.json on the Linux worker. Never send the plan or secrets to external services.
+4. Look for Ready and review data/latest.mp4 for readability, pacing, arithmetic, clipping and route labels. Compare ffprobe frame count with the sum of each scene's rounded seconds times fps.
+5. After failure inspect the printed job folder and console output. Correct invalid input or fix the dependency, then repeat the same command. Preserve data/ between runs. Archive approved output separately before starting another project.

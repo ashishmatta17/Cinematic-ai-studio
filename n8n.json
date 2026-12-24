@@ -1,0 +1,24 @@
+{
+  "name": "Documentary demo (manual)",
+  "active": false,
+  "nodes": [
+    {
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [0, 0],
+      "parameters": {}
+    },
+    {
+      "name": "Render",
+      "type": "n8n-nodes-base.ssh",
+      "typeVersion": 1,
+      "position": [240, 0],
+      "parameters": { "command": "cd /opt/cinematic-ai-studio && npm run demo" }
+    }
+  ],
+  "connections": {
+    "Start": { "main": [[{ "node": "Render", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" }
+}

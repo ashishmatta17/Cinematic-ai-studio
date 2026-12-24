@@ -1,0 +1,13 @@
+name: cinematic-compact
+services:
+  worker:
+    image: cinematic-worker:compact
+    pull_policy: never
+    network_mode: none
+    shm_size: 512mb
+    tmpfs:
+      - /home/node/node_modules:exec,uid=1000,gid=1000,size=1200m
+    volumes:
+      - output:/home/node/data
+volumes:
+  output:
