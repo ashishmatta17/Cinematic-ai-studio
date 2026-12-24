@@ -1,0 +1,41 @@
+{
+  "fps": 24,
+  "width": 1280,
+  "budgetCents": 0,
+  "retries": 1,
+  "scenes": [
+    {
+      "kind": "title",
+      "title": "The cost of distance",
+      "seconds": 3,
+      "footage": "grain.mp4",
+      "caption": "What does it cost to move one crate?"
+    },
+    {
+      "kind": "map",
+      "title": "Across the Atlantic",
+      "seconds": 3,
+      "from": { "name": "New York", "x": 0.18, "y": 0.68 },
+      "to": { "name": "London", "x": 0.82, "y": 0.4 },
+      "caption": "Imagine a shipment from New York to London."
+    },
+    {
+      "kind": "chart",
+      "title": "Freight per crate",
+      "seconds": 3,
+      "bars": [
+        { "label": "Before", "value": 50 },
+        { "label": "After", "value": 65 }
+      ],
+      "caption": "Suppose the freight rate rises from $50 to $65."
+    },
+    {
+      "kind": "stat",
+      "title": "Increase in freight",
+      "seconds": 3,
+      "value": 30,
+      "unit": "%",
+      "caption": "The extra $15 adds 30% to the original freight bill."
+    }
+  ]
+}

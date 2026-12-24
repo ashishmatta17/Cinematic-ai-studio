@@ -1,0 +1,57 @@
+import { z } from "zod";
+const label = z.string().trim().min(1).max(42);
+const point = z
+  .object({
+    name: label,
+    x: z.number().min(0).max(1),
+    y: z.number().min(0).max(1),
+  })
+  .strict();
+const common = {
+  seconds: z.number().min(1).max(60),
+  title: label,
+  caption: z.string().trim().min(1).max(80),
+};
+const scene = z.discriminatedUnion("kind", [
+  z.strictObject({
+    ...common,
+    kind: z.literal("title"),
+    footage: z.string().regex(/^[\w-]+\.mp4$/),
+  }),
+  z.strictObject({
+    ...common,
+    kind: z.literal("stat"),
+    value: z.int().nonnegative(),
+    unit: z.string().max(8),
+  }),
+  z.strictObject({
+    ...common,
+    kind: z.literal("chart"),
+    bars: z
+      .array(z.object({ label: label.max(10), value: z.number().positive() }))
+      .min(2)
+      .max(6),
+  }),
+  z.strictObject({ ...common, kind: z.literal("map"), from: point, to: point }),
+]);
+export const project = z
+  .object({
+    fps: z.int().min(24).max(60),
+    width: z.int().min(640).max(3840).multipleOf(2),
+    budgetCents: z.int().nonnegative(),
+    retries: z.int().min(0).max(3),
+    scenes: z.array(scene).min(1),
+  })
+  .strict()
+  .refine((p) => p.width % 32 === 0, "Width must be a multiple of 32 for 16:9");
+export type Project = z.infer<typeof project>;
+export type Scene = Project["scenes"][number];
+export function timeline(p: Project) {
+  let frames = 0;
+  const shots = p.scenes.map((s) => {
+    const start = frames;
+    frames += Math.round(s.seconds * p.fps);
+    return { start, duration: frames - start, scene: s };
+  });
+  return { shots, frames };
+}
