@@ -1,6 +1,26 @@
-# Cinematic AI Studio · Phase 2.1
+# Cinematic AI Studio · Phase 2.2
 
 [Download the 12-second sample](examples/demo.mp4) to see the result first. On GitHub, select **Download raw file**. This silent, made-up example shows how a freight bill can rise by 30%. FFmpeg creates the moving grain. Remotion draws the titles, schematic route, bars, counter, captions, fades and camera motion.
+
+## Try the simulated documentary director
+
+[Read the storyboard](examples/storyboard.txt) or [download the 57-second silent preview](examples/storyboard.mp4). The example asks whether the U.S. and Puerto Rico grew together. It introduces the scope of the national count, shows the two trends, and returns to the opening question.
+
+On the Linux worker, run **npm run story** after setup. This uses the supplied Census notes. For your own count comparisons, follow the research instructions below and run `npm run story -- data/my-story.json`. No keys are required.
+
+1. Open the printed **review.txt** path. Read the hook, narration, shot directions, pacing and source warnings. For each note, check the linked publication, especially geography, years and whether numbers are actuals or forecasts.
+2. Compare **storyboard.json** with **research.json** in that job folder. The visual field describes the intended production shot. The preview field describes what will actually render. Proposed maps and footage use title cards and generated grain until suitable media is available.
+3. Run the printed preview command. Open **data/latest.mp4**. Timing is estimated from narration length. The speaker and footage providers remain disconnected.
+
+The simulation organizes supplied notes by topic, rejects conflicting subjects and reversed years, and flags single-domain sourcing, potential projections, rewrites and causal language. It cannot confirm credibility, causality, copyright permissions or audience retention. Research discovery and independent verification still require editorial work.
+
+### OpenRouter development status
+
+**No network transport is enabled.** The program creates an OpenRouter chat completions request and passes it to a local simulator. The optional second argument after the input path selects a model identifier for request testing, for example `npm run story -- research.json simulation/alternate`. Changing the name changes the request and cache key. All names use the same simulator. Keep private inputs and generated requests out of Git.
+
+The job folder contains the request, response, reservation and budget. The runtime rejects any positive estimate before dispatch. An illustrative estimate uses assumed rates of $1 per million input tokens and $3 per million output tokens. It uses serialized input bytes plus a margin and the output cap. These are example prices and a rough planning estimate. Actual simulation cost is zero.
+
+Repeated requests reuse the cached response. A reservation without a response stops repeat submission. Inspect it before recovery. A malformed or truncated response cannot produce an approved render plan. Before live use, implement authenticated transport, trusted current model pricing, cumulative spending reservations, actual charge reconciliation and explicit approval. Do not enable live use by editing a model name or adding a key.
 
 ## Turn research notes into a documentary draft
 

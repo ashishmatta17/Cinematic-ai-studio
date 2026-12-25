@@ -10,3 +10,5 @@ description: Build and verify a short offline documentary from a validated scene
 5. After failure inspect the printed job folder and console output. Correct invalid input or fix the dependency, then repeat the same command. Preserve data/ between runs. Archive approved output separately before starting another project.
 
 For comparisons based on source notes, start from research.json and run npm run plan with the input path. Check review.txt against each original publication, including dates, units and geographic scope. Keep the generated draft ID when editing narration. Review again after revision, then render the printed film.json path. Treat editor-request.json as an offline preview only.
+
+For a simulated director pass, run npm run story against a reviewed research file. Verify source flags, proposed visuals and the timing of the opening question and payoff. Use the printed preview command only after editorial review. Keep API transport disconnected and leave any unresolved reservation intact for investigation.
