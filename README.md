@@ -1,6 +1,21 @@
-# Cinematic AI Studio · Phase 2.3
+# Cinematic AI Studio · Phase 2.4
 
 [Download the 12-second sample](examples/demo.mp4) to see the result first. On GitHub, select **Download raw file**. This silent, made-up example shows how a freight bill can rise by 30%. FFmpeg creates the moving grain. Remotion draws the titles, schematic route, bars, counter, captions, fades and camera motion.
+
+## Make a visual preview
+
+[Download the 66.5-second film](examples/visuals.mp4) or [review the scene and asset list](examples/visual-assets.json). This silent Census example uses original animated illustrations. The skyline, globe, ledger and coast are illustrative. They do not depict real locations, boundaries or original Census documents.
+
+On the Linux worker described below, run **npm run visuals**. Open the printed **assets.json** to review the chosen backgrounds and camera moves. Then run the printed preview command and open **data/latest.mp4**. The worker preserves the timed captions and draws charts directly from the research plan. No accounts, keys or media downloads are required.
+
+### Use your own footage
+
+1. Create **data/clips** and copy [catalog.json](examples/catalog.json) into it. Put the corresponding video files beside it. Use H.264 landscape MP4s up to 150 MB with simple filenames such as skyline.mp4.
+2. Record the actual creator, original source, license reference, tags and cost in cents. Check usage rights, required credits, model releases and commercial terms yourself. Set approved to true only after checking. Keep the evidence separately. The worker relies on your declaration and does not automatically add credits to the film.
+3. Run `npm run visuals -- research.json data/clips/catalog.json`. Review the new asset list and render using the printed command. To include existing narration, append the recording folder as the last argument. Use `npm run visuals -- research.json - data/recordings` for narration with original illustrations.
+4. The selector considers approved, zero-cost clips at least 1280×720 and long enough for the scene. It ranks exact tag matches against the art, shot type, topic and title, then prefers higher width. Each clip is used once. Unmatched scenes use original artwork. Charts always stay on a grid. Missing or invalid approved files stop the import so you can correct them.
+
+**Provider status.** Pexels search parameters and fal.ai prompts are offline proposals. The response readers are tested with simulated data. Remote results have no automatic rights approval. Unknown fal.ai prices stay blocked. No provider transport or credentials are enabled. The asset list distinguishes proposed requests from selected media. Original audio in footage is muted. Keep data and public private because both can contain working media copies.
 
 ## Rehearse the narration
 

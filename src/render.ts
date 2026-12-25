@@ -44,6 +44,7 @@ const key = digest(
     assetId +
     [
       "src/components.tsx",
+      "src/backdrop.tsx",
       "src/index.tsx",
       "src/schema.ts",
       "src/render.ts",
@@ -57,11 +58,24 @@ mkdirSync(dir, { recursive: true });
 mkdirSync("public", { recursive: true });
 console.log("Job", dir);
 reserve(film.budgetCents, 0, local.quoteCents(seconds));
-checkpoint("data/" + assetId + ".json", film.retries, asset, () => {
-  local.produce(seconds, assetId);
-});
-for (const s of film.scenes)
-  if (s.kind === "title") copyFileSync(asset, "public/" + s.footage);
+const grainScenes = film.scenes.filter(
+  (s) => s.kind === "title" && !s.background,
+);
+if (grainScenes.length) {
+  checkpoint("data/" + assetId + ".json", film.retries, asset, () => {
+    local.produce(seconds, assetId);
+  });
+  for (const s of grainScenes)
+    if (s.kind === "title") copyFileSync(asset, "public/" + s.footage);
+}
+for (const s of film.scenes) {
+  const id = s.background?.clip;
+  if (!id) continue;
+  const source = "data/visuals/" + id + ".mp4";
+  if (!intact(source, id))
+    throw Error("Missing or damaged licensed clip. Run visuals again.");
+  copyFileSync(source, "public/" + id + ".mp4");
+}
 for (const scene of film.scenes) {
   const hash = scene.voice?.audioHash;
   if (!hash) continue;

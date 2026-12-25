@@ -14,7 +14,16 @@ const cue = z.strictObject({
   timestampMs: z.null(),
   confidence: z.null(),
 });
+export const background = z.strictObject({
+  motion: z.enum(["push", "pull", "left", "right", "hold"]),
+  art: z.enum(["city", "coast", "atlas", "ledger", "grid"]),
+  clip: z
+    .string()
+    .regex(/^[a-f0-9]{64}$/)
+    .optional(),
+});
 const common = {
+  background: background.optional(),
   voice: z
     .strictObject({
       audioHash: z

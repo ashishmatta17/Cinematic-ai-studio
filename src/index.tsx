@@ -19,6 +19,7 @@ import {
   Title,
 } from "./components";
 import { project, timeline, type Project } from "./schema";
+import { Backdrop } from "./backdrop";
 import demo from "../demo.json";
 
 function Voice({
@@ -57,6 +58,7 @@ function Film({ film }: { film: Project }) {
               position: "relative",
               color: "#fff6e6",
               fontFamily: "sans-serif",
+              textShadow: s.background ? "0 2px 12px #031216" : undefined,
             }}
           >
             <Fade duration={duration}>
@@ -66,7 +68,11 @@ function Film({ film }: { film: Project }) {
                     "radial-gradient(ellipse at 25% 10%, #194550, #041219 80%)",
                 }}
               />
-              {s.kind === "title" && <Footage file={s.footage} />}
+              {s.background ? (
+                <Backdrop spec={s.background} duration={duration} />
+              ) : (
+                s.kind === "title" && <Footage file={s.footage} />
+              )}
               <div
                 style={{
                   position: "absolute",

@@ -14,3 +14,5 @@ For comparisons based on source notes, start from research.json and run npm run 
 For a simulated director pass, run npm run story against a reviewed research file. Verify source flags, proposed visuals and the timing of the opening question and payoff. Use the printed preview command only after editorial review. Keep API transport disconnected and leave any unresolved reservation intact for investigation.
 
 For voice rehearsal, run npm run voice with the reviewed input file. Check the delivery guide and estimated subtitle cues. Import only authorized local recordings under data, then use the new film plan. Verify timings, note any estimated cues and preserve the zero-dollar limit. Do not submit the request examples.
+
+For visual planning, run npm run visuals after reviewing the storyboard. Verify the rights record and actual fit of every selected clip. Check that illustrative art cannot be mistaken for evidence. Review assets.json before rendering. Treat Pexels and fal.ai proposals as offline previews only.
