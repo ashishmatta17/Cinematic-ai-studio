@@ -9,7 +9,9 @@
     "story": "node --import tsx src/story-cli.ts",
     "voice": "node --import tsx src/voice-cli.ts",
     "visuals": "node --import tsx src/visual-cli.ts",
-    "documentary": "mkdir -p data && flock data/worker.lock bash scripts/prototype.sh"
+    "documentary": "mkdir -p data && flock data/worker.lock bash scripts/prototype.sh",
+    "production-plan": "node --import tsx src/production.ts",
+    "production-render": "npm run production-plan && node_modules/.bin/remotion render src/index.tsx Documentary data/growth/production.mp4 --props=data/growth/production.props.json --concurrency=2 --is-production=false --overwrite"
   },
   "repository": {
     "type": "git",

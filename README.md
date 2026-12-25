@@ -1,10 +1,16 @@
-# Cinematic AI Studio · Phase 2.5
+# Cinematic AI Studio · Phase 2.6
 
 [Download the 12-second sample](examples/demo.mp4) to see the result first. On GitHub, select **Download raw file**. This silent, made-up example shows how a freight bill can rise by 30%. FFmpeg creates the moving grain. Remotion draws the titles, schematic route, bars, counter, captions, fades and camera motion.
 
 ## Watch the three-minute documentary
 
 [Download Who won the growth race?](examples/growth.mp4) and select **Download raw file** on GitHub. The film follows a grocery chain deciding where to expand. Texas added the most residents from 2010 to 2020. Utah had the highest percentage growth. Both rankings come from the [Census Bureau’s Table E](https://www2.census.gov/programs-surveys/decennial/2020/data/apportionment/apportionment-2020-tableE.xlsx).
+
+## Phase 2.6 production preset
+
+Run npm run production-plan to create a 1920x1080 film plan and production.forecast.json. The forecast uses example rates for planning and records zero actual spend. Run npm run production-render on a machine with at least two CPU cores to render the full three-minute H.264 file.
+
+The production preset keeps the verified 18-scene timeline and all source-linked captions. It does not add narration or paid media. Review the forecast and source record before using the output commercially.
 
 This prototype is silent with on-screen captions. The store scenario and artwork are illustrative. The [recording guide](examples/growth-guide.txt) and [timed subtitles](examples/growth.srt) accompany the film. A human-authored 18-scene script in src/growth.ts builds on the offline director’s research and shot structure. The charts calculate gains and rates from [five selected state records](growth.json). National ranks refer to the full published table. Check all script claims against the source again if you change the inputs.
 
