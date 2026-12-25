@@ -1,0 +1,96 @@
+{
+  "title": "Who won the growth race?",
+  "question": "Which state grew the most between 2010 and 2020?",
+  "topic": "resident population",
+  "wordsPerMinute": 135,
+  "sources": [
+    {
+      "id": "table-e",
+      "publisher": "U.S. Census Bureau",
+      "date": "2021-04-26",
+      "url": "https://www2.census.gov/programs-surveys/decennial/2020/data/apportionment/apportionment-2020-tableE.xlsx"
+    }
+  ],
+  "notes": [
+    {
+      "source": "table-e",
+      "topic": "resident population",
+      "heading": "California",
+      "subject": "California’s population",
+      "context": "California ranked 3 by residents added and 24 by percentage change.",
+      "excerpt": "California | 2020 39,538,223 | 2010 37,253,956 | gain 2,284,267 | 6.1% | gain rank 3 | growth rate rank 24",
+      "before": {
+        "label": "2010",
+        "value": 37253956
+      },
+      "after": {
+        "label": "2020",
+        "value": 39538223
+      }
+    },
+    {
+      "source": "table-e",
+      "topic": "resident population",
+      "heading": "Florida",
+      "subject": "Florida’s population",
+      "context": "Florida ranked 2 by residents added and 8 by percentage change.",
+      "excerpt": "Florida | 2020 21,538,187 | 2010 18,801,310 | gain 2,736,877 | 14.6% | gain rank 2 | growth rate rank 8",
+      "before": {
+        "label": "2010",
+        "value": 18801310
+      },
+      "after": {
+        "label": "2020",
+        "value": 21538187
+      }
+    },
+    {
+      "source": "table-e",
+      "topic": "resident population",
+      "heading": "Idaho",
+      "subject": "Idaho’s population",
+      "context": "Idaho ranked 22 by residents added and 2 by percentage change.",
+      "excerpt": "Idaho | 2020 1,839,106 | 2010 1,567,582 | gain 271,524 | 17.3% | gain rank 22 | growth rate rank 2",
+      "before": {
+        "label": "2010",
+        "value": 1567582
+      },
+      "after": {
+        "label": "2020",
+        "value": 1839106
+      }
+    },
+    {
+      "source": "table-e",
+      "topic": "resident population",
+      "heading": "Texas",
+      "subject": "Texas’s population",
+      "context": "Texas ranked 1 by residents added and 3 by percentage change.",
+      "excerpt": "Texas | 2020 29,145,505 | 2010 25,145,561 | gain 3,999,944 | 15.9% | gain rank 1 | growth rate rank 3",
+      "before": {
+        "label": "2010",
+        "value": 25145561
+      },
+      "after": {
+        "label": "2020",
+        "value": 29145505
+      }
+    },
+    {
+      "source": "table-e",
+      "topic": "resident population",
+      "heading": "Utah",
+      "subject": "Utah’s population",
+      "context": "Utah ranked 12 by residents added and 1 by percentage change.",
+      "excerpt": "Utah | 2020 3,271,616 | 2010 2,763,885 | gain 507,731 | 18.4% | gain rank 12 | growth rate rank 1",
+      "before": {
+        "label": "2010",
+        "value": 2763885
+      },
+      "after": {
+        "label": "2020",
+        "value": 3271616
+      }
+    }
+  ]
+}
