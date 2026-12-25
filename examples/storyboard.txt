@@ -1,0 +1,69 @@
+SIMULATED STORYBOARD — editorial review required
+Scene 1 contains rewritten claims. Check every statement against the excerpts.
+Scene 4 contains rewritten claims. Check every statement against the excerpts.
+Scene 6 contains rewritten claims. Check every statement against the excerpts.
+Note 2 lacks a period label in the excerpt. Check the publication.
+Single source domain. Seek independent corroboration before publication.
+
+0s–9s  HOOK  /  title  /  notes 1, 2
+A headline can hide a second story. Did the U.S. and Puerto Rico both grow from 2010 to 2020?
+Direction — Fade in the question over slowly moving grain.
+Viewer question or purpose — Invite a prediction before showing the numbers.
+
+9s–14s  CONTEXT  /  map  /  notes 1
+The national count covers the 50 states and Washington, D.C.
+Direction — Locate the area covered by the first count on a labeled map.
+Viewer question or purpose — Define the scope before viewers compare the figures.
+
+14s–28s  REVEAL  /  chart  /  notes 1
+The U.S. resident population rose by 7.4%, from 308,745,538 in 2010 to 331,449,281 in 2020.
+Direction — The national count. Grow both bars from a common baseline. Hold on the gap.
+Viewer question or purpose — Give viewers time to check the scale.
+
+28s–35s  TURN  /  footage  /  notes 2
+But look at what the headline leaves out. The Census Bureau reports Puerto Rico separately.
+Direction — Cut to a close shot of a separate row on the reporting form.
+Viewer question or purpose — Challenge the prediction with another count.
+
+35s–49s  REVEAL  /  chart  /  notes 2
+Puerto Rico’s resident population fell by 11.8%, from 3,725,789 in 2010 to 3,285,874 in 2020.
+Direction — Puerto Rico. Grow both bars from a common baseline. Hold on the gap.
+Viewer question or purpose — Give viewers time to check the scale.
+
+49s–57s  PAYOFF  /  title  /  notes 1, 2
+The U.S. resident population rose. Puerto Rico’s resident population fell. The same years tell opposite stories.
+Direction — Return to the opening frame and hold on the answer.
+Viewer question or purpose — Resolve the question with the observed result.
+
+Research record
+One decade, two directions
+DRAFT — Review against original sources before recording.
+
+0s–9s  One decade, two directions  [census]
+A headline can hide a second story. Did the U.S. and Puerto Rico both grow from 2010 to 2020?
+
+9s–14s  The national count  [census]
+The national count covers the 50 states and Washington, D.C.
+
+14s–28s  The national count  [census]
+The U.S. resident population rose by 7.4%, from 308,745,538 in 2010 to 331,449,281 in 2020.
+
+28s–35s  Puerto Rico  [census]
+But look at what the headline leaves out. The Census Bureau reports Puerto Rico separately.
+
+35s–49s  Puerto Rico  [census]
+Puerto Rico’s resident population fell by 11.8%, from 3,725,789 in 2010 to 3,285,874 in 2020.
+
+49s–57s  Reading the numbers  [census]
+The U.S. resident population rose. Puerto Rico’s resident population fell. The same years tell opposite stories.
+
+Calculation checks
+The national count  (331449281 − 308745538) / 308745538 × 100 = 7.3535%
+Puerto Rico  (3285874 − 3725789) / 3725789 × 100 = -11.8073%
+
+Evidence to verify
+[census] The national count — The resident population of the United States on April 1, 2020, was 331,449,281. […] The resident population increased by 22,703,743 or 7.4% from 308,745,538 in 2010.
+[census] Puerto Rico — Puerto Rico’s resident population was 3,285,874, down 11.8% from 3,725,789 in the 2010 Census.
+
+Sources
+[census] U.S. Census Bureau (2021-04-26) https://www.census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html

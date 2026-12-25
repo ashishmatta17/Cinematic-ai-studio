@@ -1,0 +1,31 @@
+One decade, two directions
+DRAFT — Review against original sources before recording.
+
+0s–6s  One decade, two directions  [census]
+Did the U.S. and Puerto Rico both grow from 2010 to 2020?
+
+6s–11s  The national count  [census]
+The national count covers the 50 states and Washington, D.C.
+
+11s–25s  The national count  [census]
+The U.S. resident population rose by 7.4%, from 308,745,538 in 2010 to 331,449,281 in 2020.
+
+25s–29s  Puerto Rico  [census]
+The Census Bureau reports Puerto Rico separately.
+
+29s–43s  Puerto Rico  [census]
+Puerto Rico’s resident population fell by 11.8%, from 3,725,789 in 2010 to 3,285,874 in 2020.
+
+43s–48s  Reading the numbers  [census]
+Over the same period, one count rose while another fell.
+
+Calculation checks
+The national count  (331449281 − 308745538) / 308745538 × 100 = 7.3535%
+Puerto Rico  (3285874 − 3725789) / 3725789 × 100 = -11.8073%
+
+Evidence to verify
+[census] The national count — The resident population of the United States on April 1, 2020, was 331,449,281. […] The resident population increased by 22,703,743 or 7.4% from 308,745,538 in 2010.
+[census] Puerto Rico — Puerto Rico’s resident population was 3,285,874, down 11.8% from 3,725,789 in the 2010 Census.
+
+Sources
+[census] U.S. Census Bureau (2021-04-26) https://www.census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html

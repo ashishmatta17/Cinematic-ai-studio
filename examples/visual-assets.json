@@ -1,0 +1,155 @@
+{
+  "manifest": [
+    {
+      "scene": 1,
+      "seconds": 10.25,
+      "art": "city",
+      "motion": "push",
+      "asset": {
+        "author": "Cinematic AI Studio",
+        "source": "Procedural SVG",
+        "license": "Project artwork",
+        "costCents": 0
+      },
+      "proposals": {
+        "pexels": {
+          "method": "GET",
+          "path": "/videos/search",
+          "query": {
+            "query": "city title resident population",
+            "orientation": "landscape",
+            "size": "large",
+            "per_page": 8
+          }
+        },
+        "fal": {
+          "prompt": "Illustrative documentary B-roll, city, resident population, resident population. Fade in the question over slowly moving grain. Twilight teal shadows, amber light, restrained camera, no text, no logos. Do not fabricate documentary evidence.",
+          "aspect_ratio": "16:9",
+          "motion": "push",
+          "quoteCents": null,
+          "blocked": true
+        }
+      }
+    },
+    {
+      "scene": 2,
+      "seconds": 5.375,
+      "art": "atlas",
+      "motion": "left",
+      "asset": {
+        "author": "Cinematic AI Studio",
+        "source": "Procedural SVG",
+        "license": "Project artwork",
+        "costCents": 0
+      },
+      "proposals": {
+        "pexels": {
+          "method": "GET",
+          "path": "/videos/search",
+          "query": {
+            "query": "atlas map resident population",
+            "orientation": "landscape",
+            "size": "large",
+            "per_page": 8
+          }
+        },
+        "fal": {
+          "prompt": "Illustrative documentary B-roll, atlas, resident population. Locate the area covered by the first count on a labeled map. Twilight teal shadows, amber light, restrained camera, no text, no logos. Do not fabricate documentary evidence.",
+          "aspect_ratio": "16:9",
+          "motion": "left",
+          "quoteCents": null,
+          "blocked": true
+        }
+      }
+    },
+    {
+      "scene": 3,
+      "seconds": 16.5,
+      "art": "grid",
+      "motion": "hold",
+      "asset": {
+        "author": "Cinematic AI Studio",
+        "source": "Procedural SVG",
+        "license": "Project artwork",
+        "costCents": 0
+      },
+      "proposals": null
+    },
+    {
+      "scene": 4,
+      "seconds": 8.166666666666666,
+      "art": "ledger",
+      "motion": "right",
+      "asset": {
+        "author": "Cinematic AI Studio",
+        "source": "Procedural SVG",
+        "license": "Project artwork",
+        "costCents": 0
+      },
+      "proposals": {
+        "pexels": {
+          "method": "GET",
+          "path": "/videos/search",
+          "query": {
+            "query": "ledger footage resident population",
+            "orientation": "landscape",
+            "size": "large",
+            "per_page": 8
+          }
+        },
+        "fal": {
+          "prompt": "Illustrative documentary B-roll, ledger, resident population. Cut to a close shot of a separate row on the reporting form. Twilight teal shadows, amber light, restrained camera, no text, no logos. Do not fabricate documentary evidence.",
+          "aspect_ratio": "16:9",
+          "motion": "right",
+          "quoteCents": null,
+          "blocked": true
+        }
+      }
+    },
+    {
+      "scene": 5,
+      "seconds": 16.5,
+      "art": "grid",
+      "motion": "hold",
+      "asset": {
+        "author": "Cinematic AI Studio",
+        "source": "Procedural SVG",
+        "license": "Project artwork",
+        "costCents": 0
+      },
+      "proposals": null
+    },
+    {
+      "scene": 6,
+      "seconds": 9.708333333333334,
+      "art": "coast",
+      "motion": "pull",
+      "asset": {
+        "author": "Cinematic AI Studio",
+        "source": "Procedural SVG",
+        "license": "Project artwork",
+        "costCents": 0
+      },
+      "proposals": {
+        "pexels": {
+          "method": "GET",
+          "path": "/videos/search",
+          "query": {
+            "query": "coast title resident population",
+            "orientation": "landscape",
+            "size": "large",
+            "per_page": 8
+          }
+        },
+        "fal": {
+          "prompt": "Illustrative documentary B-roll, coast, resident population, resident population. Return to the opening frame and hold on the answer. Twilight teal shadows, amber light, restrained camera, no text, no logos. Do not fabricate documentary evidence.",
+          "aspect_ratio": "16:9",
+          "motion": "pull",
+          "quoteCents": null,
+          "blocked": true
+        }
+      }
+    }
+  ],
+  "spentCents": 0
+}

@@ -106,8 +106,8 @@ export function Chart({ bars }: Shot<"chart">) {
       }}
     >
       {bars.map((b, i) => (
-        <div key={i} style={{ width: 138 }}>
-          {b.value}
+        <div key={i} style={{ width: bars.length <= 4 ? 200 : 138 }}>
+          {b.value.toLocaleString("en-US", { maximumFractionDigits: 8 })}
           <div
             style={{
               height: (205 * t * b.value) / max,

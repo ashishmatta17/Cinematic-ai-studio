@@ -1,0 +1,89 @@
+Scene 1 · hook · 0.00s
+Curious and close. Let the question hang. Pause 650 ms after the line.
+Ask which state grew the most in a decade. Two people can give different answers and both be right.
+Timing — estimated
+
+Scene 2 · context · 9.00s
+Calm and precise. Separate the places clearly. Pause 350 ms after the line.
+Imagine you run a chain of grocery stores. You have enough money for one more location. Where would you look?
+Timing — estimated
+
+Scene 3 · context · 19.00s
+Calm and precise. Separate the places clearly. Pause 350 ms after the line.
+Start with the US Census. Compare the people living in each state in April 2010 with the count in April 2020.
+Timing — estimated
+
+Scene 4 · reveal · 29.00s
+Slow down for the figures. Stress the change. Pause 550 ms after the line.
+Texas began the decade with more than 25 million residents. Utah had fewer than three million. Keep that gap in mind.
+Timing — estimated
+
+Scene 5 · reveal · 39.00s
+Slow down for the figures. Stress the change. Pause 550 ms after the line.
+Ten years later, both states had grown. Subtract the earlier population from the later one to see how many residents each gained.
+Timing — estimated
+
+Scene 6 · reveal · 50.00s
+Slow down for the figures. Stress the change. Pause 550 ms after the line.
+Texas gained almost four million residents. Utah gained just over half a million. By this measure Texas was far ahead.
+Timing — estimated
+
+Scene 7 · turn · 60.00s
+Lower the intensity. Pause before the contrast. Pause 600 ms after the line.
+Consider the scale. Texas added more people in a decade than the entire population of Utah at the end of it.
+Timing — estimated
+
+Scene 8 · context · 70.00s
+Calm and precise. Separate the places clearly. Pause 350 ms after the line.
+Compare the three biggest gains in the country. Florida came second and California third. Neither came close to Texas.
+Timing — estimated
+
+Scene 9 · turn · 80.00s
+Lower the intensity. Pause before the contrast. Pause 600 ms after the line.
+Now imagine running a small town. A thousand new residents might fill the local school. In a big city the same increase could barely register.
+Timing — estimated
+
+Scene 10 · context · 90.00s
+Calm and precise. Separate the places clearly. Pause 350 ms after the line.
+To compare the pace of growth, divide each gain by the population at the start. Multiply by a hundred to get a percentage.
+Timing — estimated
+
+Scene 11 · reveal · 100.00s
+Slow down for the figures. Stress the change. Pause 550 ms after the line.
+Texas grew by 15.9 percent. Utah grew by 18.4 percent. The smaller state now leads the comparison.
+Timing — estimated
+
+Scene 12 · turn · 110.00s
+Lower the intensity. Pause before the contrast. Pause 600 ms after the line.
+Look at Idaho. Its population grew by just over a quarter of a million people. That gain looks modest next to Texas.
+Timing — estimated
+
+Scene 13 · reveal · 120.00s
+Slow down for the figures. Stress the change. Pause 550 ms after the line.
+Yet Idaho grew by 17.3 percent. Utah took first place nationally, Idaho second and Texas third.
+Timing — estimated
+
+Scene 14 · context · 130.00s
+Calm and precise. Separate the places clearly. Pause 350 ms after the line.
+Return to the grocery chain. If you chose by growth rate alone, Idaho would beat California by a wide margin.
+Timing — estimated
+
+Scene 15 · reveal · 140.00s
+Slow down for the figures. Stress the change. Pause 550 ms after the line.
+Switch to the number of residents added. California gained more than eight times as many people as Idaho.
+Timing — estimated
+
+Scene 16 · turn · 150.00s
+Lower the intensity. Pause before the contrast. Pause 600 ms after the line.
+Neither chart tells you how many people live within a short drive of a particular store. You still need local evidence.
+Timing — estimated
+
+Scene 17 · context · 160.00s
+Calm and precise. Separate the places clearly. Pause 350 ms after the line.
+A population change also leaves the cause open. Births, deaths and migration can all affect the total. Two snapshots cannot separate them.
+Timing — estimated
+
+Scene 18 · payoff · 170.00s
+Resolve the question gently. Leave room at the end. Pause 900 ms after the line.
+Texas added the most residents. Utah grew fastest. The next time a headline says growth, ask what the writer measured.
+Timing — estimated

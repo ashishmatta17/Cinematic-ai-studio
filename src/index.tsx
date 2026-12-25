@@ -1,5 +1,8 @@
 import {
   AbsoluteFill,
+  Audio,
+  staticFile,
+  useCurrentFrame,
   Composition,
   Sequence,
   registerRoot,
@@ -16,7 +19,23 @@ import {
   Title,
 } from "./components";
 import { project, timeline, type Project } from "./schema";
+import { Backdrop } from "./backdrop";
 import demo from "../demo.json";
+
+function Voice({
+  voice,
+}: {
+  voice: NonNullable<Project["scenes"][number]["voice"]>;
+}) {
+  const ms = (1000 * useCurrentFrame()) / useVideoConfig().fps;
+  const cue = voice.cues.find((c) => c.startMs <= ms && ms < c.endMs);
+  return (
+    <>
+      {voice.audioHash && <Audio src={staticFile(voice.audioHash + ".mp3")} />}
+      {cue && <Caption text={cue.text} />}
+    </>
+  );
+}
 
 function Film({ film }: { film: Project }) {
   const { width } = useVideoConfig();
@@ -39,6 +58,7 @@ function Film({ film }: { film: Project }) {
               position: "relative",
               color: "#fff6e6",
               fontFamily: "sans-serif",
+              textShadow: s.background ? "0 2px 12px #031216" : undefined,
             }}
           >
             <Fade duration={duration}>
@@ -48,7 +68,11 @@ function Film({ film }: { film: Project }) {
                     "radial-gradient(ellipse at 25% 10%, #194550, #041219 80%)",
                 }}
               />
-              {s.kind === "title" && <Footage file={s.footage} />}
+              {s.background ? (
+                <Backdrop spec={s.background} duration={duration} />
+              ) : (
+                s.kind === "title" && <Footage file={s.footage} />
+              )}
               <div
                 style={{
                   position: "absolute",
@@ -61,7 +85,7 @@ function Film({ film }: { film: Project }) {
                   color: "#ffca79",
                 }}
               >
-                FIELD NOTES　 /　 ILLUSTRATIVE EXAMPLE{" "}
+                FIELD NOTES　 /　 {film.credit ?? "ILLUSTRATIVE EXAMPLE"}
                 <span style={{ float: "right" }}>
                   {String(i + 1).padStart(2, "0")}
                 </span>
@@ -80,8 +104,9 @@ function Film({ film }: { film: Project }) {
                   {s.kind === "stat" && <Statistic {...s} />}
                 </AbsoluteFill>
               </Camera>
-              <Caption text={s.caption} />
+              {!s.voice && <Caption text={s.caption} />}
             </Fade>
+            {s.voice && <Voice voice={s.voice} />}
           </div>
         </Sequence>
       ))}

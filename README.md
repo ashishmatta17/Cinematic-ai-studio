@@ -1,6 +1,88 @@
-# Cinematic AI Studio · Phase 1.6
+# Cinematic AI Studio · Phase 2.5
 
 [Download the 12-second sample](examples/demo.mp4) to see the result first. On GitHub, select **Download raw file**. This silent, made-up example shows how a freight bill can rise by 30%. FFmpeg creates the moving grain. Remotion draws the titles, schematic route, bars, counter, captions, fades and camera motion.
+
+## Watch the three-minute documentary
+
+[Download Who won the growth race?](examples/growth.mp4) and select **Download raw file** on GitHub. The film follows a grocery chain deciding where to expand. Texas added the most residents from 2010 to 2020. Utah had the highest percentage growth. Both rankings come from the [Census Bureau’s Table E](https://www2.census.gov/programs-surveys/decennial/2020/data/apportionment/apportionment-2020-tableE.xlsx).
+
+This prototype is silent with on-screen captions. The store scenario and artwork are illustrative. The [recording guide](examples/growth-guide.txt) and [timed subtitles](examples/growth.srt) accompany the film. A human-authored 18-scene script in src/growth.ts builds on the offline director’s research and shot structure. The charts calculate gains and rates from [five selected state records](growth.json). National ranks refer to the full published table. Check all script claims against the source again if you change the inputs.
+
+### Run the complete example
+
+- **On Windows or Mac**, download and extract the project ZIP. Start Docker Desktop in Linux container mode. Double-click Make Documentary.cmd on Windows or Make Documentary.command on Mac. If your system blocks scripts, use the Linux worker method below or watch the download first.
+- **On a Linux worker**, follow the dependency setup below and run `npm run documentary`. The first setup downloads software. Production uses local files and no API keys. To use n8n, import n8n-documentary.json, set your SSH worker credential and adjust the project path before executing manually.
+- **After a successful run**, open **data/growth/film.mp4**. This folder also contains the shot list, sources, asset manifest, recording guide, offline voice requests, scene plan and subtitles. The render also replaces data/latest.mp4. Save copies before changing the story.
+
+If interrupted, rerun the same command. Completed work is reused. A partial video restarts at the beginning of the render stage. A completed repeat uses the cached video. The schedule is fixed at three minutes and 24 frames per second. No scheduler, hosting, paid provider or publishing service is started.
+
+For optional local media on Linux, set STUDIO_CATALOG to a reviewed catalog path and STUDIO_RECORDINGS to a folder of approved recordings using the instructions below. Each setting is optional. Use the request keys in data/growth/requests.json. Timings are estimates until recordings are supplied. A clip that exceeds its scene including the delivery pause stops the run. The worker does not trim speech to fit.
+
+## Make a visual preview
+
+[Download the 66.5-second film](examples/visuals.mp4) or [review the scene and asset list](examples/visual-assets.json). This silent Census example uses original animated illustrations. The skyline, globe, ledger and coast are illustrative. They do not depict real locations, boundaries or original Census documents.
+
+On the Linux worker described below, run **npm run visuals**. Open the printed **assets.json** to review the chosen backgrounds and camera moves. Then run the printed preview command and open **data/latest.mp4**. The worker preserves the timed captions and draws charts directly from the research plan. No accounts, keys or media downloads are required.
+
+### Use your own footage
+
+1. Create **data/clips** and copy [catalog.json](examples/catalog.json) into it. Put the corresponding video files beside it. Use H.264 landscape MP4s up to 150 MB with simple filenames such as skyline.mp4.
+2. Record the actual creator, original source, license reference, tags and cost in cents. Check usage rights, required credits, model releases and commercial terms yourself. Set approved to true only after checking. Keep the evidence separately. The worker relies on your declaration and does not automatically add credits to the film.
+3. Run `npm run visuals -- research.json data/clips/catalog.json`. Review the new asset list and render using the printed command. To include existing narration, append the recording folder as the last argument. Use `npm run visuals -- research.json - data/recordings` for narration with original illustrations.
+4. The selector considers approved, zero-cost clips at least 1280×720 and long enough for the scene. It ranks exact tag matches against the art, shot type, topic and title, then prefers higher width. Each clip is used once. Unmatched scenes use original artwork. Charts always stay on a grid. Missing or invalid approved files stop the import so you can correct them.
+
+**Provider status.** Pexels search parameters and fal.ai prompts are offline proposals. The response readers are tested with simulated data. Remote results have no automatic rights approval. Unknown fal.ai prices stay blocked. No provider transport or credentials are enabled. The asset list distinguishes proposed requests from selected media. Original audio in footage is muted. Keep data and public private because both can contain working media copies.
+
+## Rehearse the narration
+
+[Read the recording guide](examples/voice-guide.txt), [download the subtitles](examples/voice.srt) or [watch the silent caption rehearsal](examples/voice.mp4). The small gaps between captions allow the narrator to pause.
+
+On a Linux worker with the setup below, run **npm run voice**. Open the printed guide.txt file. Read each line at the suggested pace, then run the preview command printed beneath it. For a different research file use `npm run voice -- data/my-story.json`. Review the sources and script with **npm run story** first.
+
+The guide contains delivery notes for the question, context, numerical reveals, contrast and ending. The rehearsal makes no audio. It estimates caption timing, including extra time for large numbers. The same schedule drives the on-screen text, captions.json and subtitles.srt. In a player, leave external subtitles off when viewing the preview because the text already appears on screen.
+
+### Add existing recordings on Linux
+
+1. Create a **data/recordings** folder. Use only recordings you have permission to use. Keep the originals safe.
+2. Open the generated **requests.json**. For each line, copy its key into the filename. Use the full key followed by **.mp3** for a recording or **.json** for a saved ElevenLabs MP3 response with audio_base64 and original character alignment. Supply exactly one file per key. Do not add extra pauses at the end. The worker adds them.
+3. Run `npm run voice -- research.json data/recordings` and then the new preview command. Open data/latest.mp4. Check the result by ear before publishing. The MP3 must fit within a minute including the pause. Long passages need shorter scenes.
+4. The worker reads actual clip lengths with FFmpeg. Plain MP3s use estimated phrase boundaries. Saved timestamps must match the script exactly. If a file is missing or damaged, restore the original and repeat the import. The worker verifies cached recordings before rendering.
+
+Requests are offline examples for ElevenLabs. The worker never sends them or reads an API key. **budget.json** shows a hypothetical 10 cents per thousand characters for comparison only. The spending limit and actual API cost remain zero. Local recordings and working copies under data and public are private working files. Do not publish these folders or expose a development server with private recordings.
+
+## Try the simulated documentary director
+
+[Read the storyboard](examples/storyboard.txt) or [download the 57-second silent preview](examples/storyboard.mp4). The example asks whether the U.S. and Puerto Rico grew together. It introduces the scope of the national count, shows the two trends, and returns to the opening question.
+
+On the Linux worker, run **npm run story** after setup. This uses the supplied Census notes. For your own count comparisons, follow the research instructions below and run `npm run story -- data/my-story.json`. No keys are required.
+
+1. Open the printed **review.txt** path. Read the hook, narration, shot directions, pacing and source warnings. For each note, check the linked publication, especially geography, years and whether numbers are actuals or forecasts.
+2. Compare **storyboard.json** with **research.json** in that job folder. The visual field describes the intended production shot. The preview field describes what will actually render. Proposed maps and footage use title cards and generated grain until suitable media is available.
+3. Run the printed preview command. Open **data/latest.mp4**. Timing is estimated from narration length. The speaker and footage providers remain disconnected.
+
+The simulation organizes supplied notes by topic, rejects conflicting subjects and reversed years, and flags single-domain sourcing, potential projections, rewrites and causal language. It cannot confirm credibility, causality, copyright permissions or audience retention. Research discovery and independent verification still require editorial work.
+
+### OpenRouter development status
+
+**No network transport is enabled.** The program creates an OpenRouter chat completions request and passes it to a local simulator. The optional second argument after the input path selects a model identifier for request testing, for example `npm run story -- research.json simulation/alternate`. Changing the name changes the request and cache key. All names use the same simulator. Keep private inputs and generated requests out of Git.
+
+The job folder contains the request, response, reservation and budget. The runtime rejects any positive estimate before dispatch. An illustrative estimate uses assumed rates of $1 per million input tokens and $3 per million output tokens. It uses serialized input bytes plus a margin and the output cap. These are example prices and a rough planning estimate. Actual simulation cost is zero.
+
+Repeated requests reuse the cached response. A reservation without a response stops repeat submission. Inspect it before recovery. A malformed or truncated response cannot produce an approved render plan. Before live use, implement authenticated transport, trusted current model pricing, cumulative spending reservations, actual charge reconciliation and explicit approval. Do not enable live use by editing a model name or adding a key.
+
+## Turn research notes into a documentary draft
+
+[Read the timed script](examples/census-review.txt) or [download the 48-second preview](examples/census.mp4). This example uses the [U.S. Census Bureau’s 2020 results](https://www.census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html). The U.S. count covers the 50 states and D.C. Puerto Rico is reported separately.
+
+With the Linux setup below, run `npm run plan`. The command prints the location of **review.txt** and the exact command to render a silent preview. Read the review before rendering. Each plan gets its own folder under data/plans. Identical inputs regenerate the same files, so keep edits in a separate copy.
+
+1. Copy **research.json** to **data/my-story.json**. Replace the title, question and notes. Each note compares two positive whole counts up to nine digits. Use matching period labels in chronological order and the same units. For instance, compare customer counts across two years.
+2. Record the publisher, publication date, HTTPS link and source ID. Include a short excerpt containing both counts. Use the same source ID in the note. The planner selects notes with the requested topic in file order, ignoring letter case.
+3. Run `npm run plan -- data/my-story.json`. Check the calculations, source links, units, dates, context and wording in **review.txt**. Read the narration aloud. Timing is an estimate based on words per minute.
+4. To revise narration, copy **draft.json** from that plan folder to **data/edit.json**. Change only the narration lines. Run `npm run plan -- data/my-story.json data/edit.json`. Review the new output. Revisions adjust timing. The original captions and facts stay fixed. To change them, edit the input notes and regenerate.
+5. Run the printed render command. The movie appears at **data/latest.mp4**. It is silent. Recording and publication are separate steps.
+
+The local planner uses templates and arithmetic. You supply the research. It checks numeric matches in excerpts but cannot authenticate sources, validate interpretation or detect all misleading rewrites. Check the original publications before recording. The generated **research.json** contains evidence and a timed script. **film.json** feeds Remotion. **editor-request.json** previews a possible future AI editing request. No requests are sent and no keys are used. Keep these files private if your inputs are sensitive.
 
 ## One-minute film
 

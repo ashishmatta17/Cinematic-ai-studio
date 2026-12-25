@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:02,914
+A headline can hide a second story.
+
+2
+00:00:02,914 --> 00:00:05,412
+Did the U.S. and Puerto Rico
+
+3
+00:00:05,412 --> 00:00:09,575
+both grow from 2010 to 2020?
+
+4
+00:00:10,250 --> 00:00:12,333
+The national count covers the
+
+5
+00:00:12,333 --> 00:00:15,250
+50 states and Washington, D.C.
+
+6
+00:00:15,625 --> 00:00:20,398
+The U.S. resident population rose by 7.4%,
+
+7
+00:00:20,398 --> 00:00:25,967
+from 308,745,538 in 2010
+
+8
+00:00:25,967 --> 00:00:31,535
+to 331,449,281 in 2020.
+
+9
+00:00:32,125 --> 00:00:36,139
+But look at what the headline leaves out.
+
+10
+00:00:36,139 --> 00:00:38,147
+The Census Bureau reports
+
+11
+00:00:38,147 --> 00:00:39,652
+Puerto Rico separately.
+
+12
+00:00:40,292 --> 00:00:41,883
+Puerto Rico’s resident population
+
+13
+00:00:41,883 --> 00:00:49,043
+fell by 11.8%, from 3,725,789
+
+14
+00:00:49,043 --> 00:00:56,202
+in 2010 to 3,285,874 in 2020.
+
+15
+00:00:56,792 --> 00:00:59,540
+The U.S. resident population rose.
+
+16
+00:00:59,540 --> 00:01:02,287
+Puerto Rico’s resident population fell.
+
+17
+00:01:02,287 --> 00:01:05,584
+The same years tell opposite stories.

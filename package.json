@@ -4,7 +4,12 @@
   "description": "Automated cloud based cinematic AI documentary production engine",
   "scripts": {
     "test": "tsc && node --import tsx --test src/*.test.ts",
-    "demo": "mkdir -p data && flock data/worker.lock node --import tsx src/render.ts"
+    "demo": "mkdir -p data && flock data/worker.lock node --import tsx src/render.ts",
+    "plan": "node --import tsx src/plan.ts",
+    "story": "node --import tsx src/story-cli.ts",
+    "voice": "node --import tsx src/voice-cli.ts",
+    "visuals": "node --import tsx src/visual-cli.ts",
+    "documentary": "mkdir -p data && flock data/worker.lock bash scripts/prototype.sh"
   },
   "repository": {
     "type": "git",
