@@ -6,7 +6,8 @@
     "test": "tsc && node --import tsx --test src/*.test.ts",
     "demo": "mkdir -p data && flock data/worker.lock node --import tsx src/render.ts",
     "plan": "node --import tsx src/plan.ts",
-    "story": "node --import tsx src/story-cli.ts"
+    "story": "node --import tsx src/story-cli.ts",
+    "voice": "node --import tsx src/voice-cli.ts"
   },
   "repository": {
     "type": "git",

@@ -12,3 +12,5 @@ description: Build and verify a short offline documentary from a validated scene
 For comparisons based on source notes, start from research.json and run npm run plan with the input path. Check review.txt against each original publication, including dates, units and geographic scope. Keep the generated draft ID when editing narration. Review again after revision, then render the printed film.json path. Treat editor-request.json as an offline preview only.
 
 For a simulated director pass, run npm run story against a reviewed research file. Verify source flags, proposed visuals and the timing of the opening question and payoff. Use the printed preview command only after editorial review. Keep API transport disconnected and leave any unresolved reservation intact for investigation.
+
+For voice rehearsal, run npm run voice with the reviewed input file. Check the delivery guide and estimated subtitle cues. Import only authorized local recordings under data, then use the new film plan. Verify timings, note any estimated cues and preserve the zero-dollar limit. Do not submit the request examples.

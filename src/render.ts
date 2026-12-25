@@ -6,7 +6,7 @@ import {
   renameSync,
   copyFileSync,
 } from "node:fs";
-import { checkpoint, digest, reserve, type Provider } from "./jobs";
+import { checkpoint, digest, intact, reserve, type Provider } from "./jobs";
 import { project, timeline } from "./schema";
 
 const film = project.parse(
@@ -62,6 +62,16 @@ checkpoint("data/" + assetId + ".json", film.retries, asset, () => {
 });
 for (const s of film.scenes)
   if (s.kind === "title") copyFileSync(asset, "public/" + s.footage);
+for (const scene of film.scenes) {
+  const hash = scene.voice?.audioHash;
+  if (!hash) continue;
+  const source = "data/audio/" + hash + ".mp3";
+  if (!intact(source, hash))
+    throw Error(
+      "Missing or damaged narration. Run npm run voice again with the original recordings.",
+    );
+  copyFileSync(source, "public/" + hash + ".mp3");
+}
 const props = dir + "/props.json";
 const output = dir + "/film.mp4";
 checkpoint(dir + "/job.json", film.retries, output, () => {

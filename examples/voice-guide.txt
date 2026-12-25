@@ -1,0 +1,29 @@
+Scene 1 · hook · 0.00s
+Curious and close. Let the question hang. Pause 650 ms after the line.
+A headline can hide a second story. Did the U.S. and Puerto Rico both grow from 2010 to 2020?
+Timing — estimated
+
+Scene 2 · context · 10.25s
+Calm and precise. Separate the places clearly. Pause 350 ms after the line.
+The national count covers the 50 states and Washington, D.C.
+Timing — estimated
+
+Scene 3 · reveal · 15.63s
+Slow down for the figures. Stress the change. Pause 550 ms after the line.
+The U.S. resident population rose by 7.4%, from 308,745,538 in 2010 to 331,449,281 in 2020.
+Timing — estimated
+
+Scene 4 · turn · 32.13s
+Lower the intensity. Pause before the contrast. Pause 600 ms after the line.
+But look at what the headline leaves out. The Census Bureau reports Puerto Rico separately.
+Timing — estimated
+
+Scene 5 · reveal · 40.29s
+Slow down for the figures. Stress the change. Pause 550 ms after the line.
+Puerto Rico’s resident population fell by 11.8%, from 3,725,789 in 2010 to 3,285,874 in 2020.
+Timing — estimated
+
+Scene 6 · payoff · 56.79s
+Resolve the question gently. Leave room at the end. Pause 900 ms after the line.
+The U.S. resident population rose. Puerto Rico’s resident population fell. The same years tell opposite stories.
+Timing — estimated

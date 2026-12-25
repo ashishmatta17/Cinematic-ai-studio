@@ -1,6 +1,23 @@
-# Cinematic AI Studio · Phase 2.2
+# Cinematic AI Studio · Phase 2.3
 
 [Download the 12-second sample](examples/demo.mp4) to see the result first. On GitHub, select **Download raw file**. This silent, made-up example shows how a freight bill can rise by 30%. FFmpeg creates the moving grain. Remotion draws the titles, schematic route, bars, counter, captions, fades and camera motion.
+
+## Rehearse the narration
+
+[Read the recording guide](examples/voice-guide.txt), [download the subtitles](examples/voice.srt) or [watch the silent caption rehearsal](examples/voice.mp4). The small gaps between captions allow the narrator to pause.
+
+On a Linux worker with the setup below, run **npm run voice**. Open the printed guide.txt file. Read each line at the suggested pace, then run the preview command printed beneath it. For a different research file use `npm run voice -- data/my-story.json`. Review the sources and script with **npm run story** first.
+
+The guide contains delivery notes for the question, context, numerical reveals, contrast and ending. The rehearsal makes no audio. It estimates caption timing, including extra time for large numbers. The same schedule drives the on-screen text, captions.json and subtitles.srt. In a player, leave external subtitles off when viewing the preview because the text already appears on screen.
+
+### Add existing recordings on Linux
+
+1. Create a **data/recordings** folder. Use only recordings you have permission to use. Keep the originals safe.
+2. Open the generated **requests.json**. For each line, copy its key into the filename. Use the full key followed by **.mp3** for a recording or **.json** for a saved ElevenLabs MP3 response with audio_base64 and original character alignment. Supply exactly one file per key. Do not add extra pauses at the end. The worker adds them.
+3. Run `npm run voice -- research.json data/recordings` and then the new preview command. Open data/latest.mp4. Check the result by ear before publishing. The MP3 must fit within a minute including the pause. Long passages need shorter scenes.
+4. The worker reads actual clip lengths with FFmpeg. Plain MP3s use estimated phrase boundaries. Saved timestamps must match the script exactly. If a file is missing or damaged, restore the original and repeat the import. The worker verifies cached recordings before rendering.
+
+Requests are offline examples for ElevenLabs. The worker never sends them or reads an API key. **budget.json** shows a hypothetical 10 cents per thousand characters for comparison only. The spending limit and actual API cost remain zero. Local recordings and working copies under data and public are private working files. Do not publish these folders or expose a development server with private recordings.
 
 ## Try the simulated documentary director
 

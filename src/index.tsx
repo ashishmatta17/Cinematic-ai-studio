@@ -1,5 +1,8 @@
 import {
   AbsoluteFill,
+  Audio,
+  staticFile,
+  useCurrentFrame,
   Composition,
   Sequence,
   registerRoot,
@@ -17,6 +20,21 @@ import {
 } from "./components";
 import { project, timeline, type Project } from "./schema";
 import demo from "../demo.json";
+
+function Voice({
+  voice,
+}: {
+  voice: NonNullable<Project["scenes"][number]["voice"]>;
+}) {
+  const ms = (1000 * useCurrentFrame()) / useVideoConfig().fps;
+  const cue = voice.cues.find((c) => c.startMs <= ms && ms < c.endMs);
+  return (
+    <>
+      {voice.audioHash && <Audio src={staticFile(voice.audioHash + ".mp3")} />}
+      {cue && <Caption text={cue.text} />}
+    </>
+  );
+}
 
 function Film({ film }: { film: Project }) {
   const { width } = useVideoConfig();
@@ -80,8 +98,9 @@ function Film({ film }: { film: Project }) {
                   {s.kind === "stat" && <Statistic {...s} />}
                 </AbsoluteFill>
               </Camera>
-              <Caption text={s.caption} />
+              {!s.voice && <Caption text={s.caption} />}
             </Fade>
+            {s.voice && <Voice voice={s.voice} />}
           </div>
         </Sequence>
       ))}
