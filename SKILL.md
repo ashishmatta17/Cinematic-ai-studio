@@ -16,3 +16,5 @@ For a simulated director pass, run npm run story against a reviewed research fil
 For voice rehearsal, run npm run voice with the reviewed input file. Check the delivery guide and estimated subtitle cues. Import only authorized local recordings under data, then use the new film plan. Verify timings, note any estimated cues and preserve the zero-dollar limit. Do not submit the request examples.
 
 For visual planning, run npm run visuals after reviewing the storyboard. Verify the rights record and actual fit of every selected clip. Check that illustrative art cannot be mistaken for evidence. Review assets.json before rendering. Treat Pexels and fal.ai proposals as offline previews only.
+
+For the integrated three-minute prototype run npm run documentary. Review growth.json against Table E and check the narrative in src/growth.ts if inputs change. Verify 4,320 decoded frames and 180 seconds, then repeat to check cache reuse. A restart repeats an unfinished render. Keep any private media under data.

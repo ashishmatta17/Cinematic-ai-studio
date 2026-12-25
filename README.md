@@ -1,6 +1,22 @@
-# Cinematic AI Studio · Phase 2.4
+# Cinematic AI Studio · Phase 2.5
 
 [Download the 12-second sample](examples/demo.mp4) to see the result first. On GitHub, select **Download raw file**. This silent, made-up example shows how a freight bill can rise by 30%. FFmpeg creates the moving grain. Remotion draws the titles, schematic route, bars, counter, captions, fades and camera motion.
+
+## Watch the three-minute documentary
+
+[Download Who won the growth race?](examples/growth.mp4) and select **Download raw file** on GitHub. The film follows a grocery chain deciding where to expand. Texas added the most residents from 2010 to 2020. Utah had the highest percentage growth. Both rankings come from the [Census Bureau’s Table E](https://www2.census.gov/programs-surveys/decennial/2020/data/apportionment/apportionment-2020-tableE.xlsx).
+
+This prototype is silent with on-screen captions. The store scenario and artwork are illustrative. The [recording guide](examples/growth-guide.txt) and [timed subtitles](examples/growth.srt) accompany the film. A human-authored 18-scene script in src/growth.ts builds on the offline director’s research and shot structure. The charts calculate gains and rates from [five selected state records](growth.json). National ranks refer to the full published table. Check all script claims against the source again if you change the inputs.
+
+### Run the complete example
+
+- **On Windows or Mac**, download and extract the project ZIP. Start Docker Desktop in Linux container mode. Double-click Make Documentary.cmd on Windows or Make Documentary.command on Mac. If your system blocks scripts, use the Linux worker method below or watch the download first.
+- **On a Linux worker**, follow the dependency setup below and run `npm run documentary`. The first setup downloads software. Production uses local files and no API keys. To use n8n, import n8n-documentary.json, set your SSH worker credential and adjust the project path before executing manually.
+- **After a successful run**, open **data/growth/film.mp4**. This folder also contains the shot list, sources, asset manifest, recording guide, offline voice requests, scene plan and subtitles. The render also replaces data/latest.mp4. Save copies before changing the story.
+
+If interrupted, rerun the same command. Completed work is reused. A partial video restarts at the beginning of the render stage. A completed repeat uses the cached video. The schedule is fixed at three minutes and 24 frames per second. No scheduler, hosting, paid provider or publishing service is started.
+
+For optional local media on Linux, set STUDIO_CATALOG to a reviewed catalog path and STUDIO_RECORDINGS to a folder of approved recordings using the instructions below. Each setting is optional. Use the request keys in data/growth/requests.json. Timings are estimates until recordings are supplied. A clip that exceeds its scene including the delivery pause stops the run. The worker does not trim speech to fit.
 
 ## Make a visual preview
 

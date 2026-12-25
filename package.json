@@ -8,7 +8,8 @@
     "plan": "node --import tsx src/plan.ts",
     "story": "node --import tsx src/story-cli.ts",
     "voice": "node --import tsx src/voice-cli.ts",
-    "visuals": "node --import tsx src/visual-cli.ts"
+    "visuals": "node --import tsx src/visual-cli.ts",
+    "documentary": "mkdir -p data && flock data/worker.lock bash scripts/prototype.sh"
   },
   "repository": {
     "type": "git",

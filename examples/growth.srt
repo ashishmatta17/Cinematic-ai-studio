@@ -1,0 +1,251 @@
+1
+00:00:00,000 --> 00:00:03,955
+Ask which state grew the most in a decade.
+
+2
+00:00:03,955 --> 00:00:06,153
+Two people can give different
+
+3
+00:00:06,153 --> 00:00:08,350
+answers and both be right.
+
+4
+00:00:09,000 --> 00:00:12,860
+Imagine you run a chain of grocery stores.
+
+5
+00:00:12,860 --> 00:00:16,720
+You have enough money for one more location.
+
+6
+00:00:16,720 --> 00:00:18,650
+Where would you look?
+
+7
+00:00:19,000 --> 00:00:20,930
+Start with the US Census.
+
+8
+00:00:20,930 --> 00:00:24,018
+Compare the people living in each state in
+
+9
+00:00:24,018 --> 00:00:28,650
+April 2010 with the count in April 2020.
+
+10
+00:00:29,000 --> 00:00:31,054
+Texas began the decade with
+
+11
+00:00:31,054 --> 00:00:33,930
+more than 25 million residents.
+
+12
+00:00:33,930 --> 00:00:36,396
+Utah had fewer than three million.
+
+13
+00:00:36,396 --> 00:00:38,450
+Keep that gap in mind.
+
+14
+00:00:39,000 --> 00:00:42,325
+Ten years later, both states had grown.
+
+15
+00:00:42,325 --> 00:00:44,225
+Subtract the earlier population
+
+16
+00:00:44,225 --> 00:00:47,550
+from the later one to see how
+
+17
+00:00:47,550 --> 00:00:49,450
+many residents each gained.
+
+18
+00:00:50,000 --> 00:00:52,835
+Texas gained almost four million residents.
+
+19
+00:00:52,835 --> 00:00:56,143
+Utah gained just over half a million.
+
+20
+00:00:56,143 --> 00:00:59,450
+By this measure Texas was far ahead.
+
+21
+00:01:00,000 --> 00:01:01,343
+Consider the scale.
+
+22
+00:01:01,343 --> 00:01:05,371
+Texas added more people in a decade than the
+
+23
+00:01:05,371 --> 00:01:09,400
+entire population of Utah at the end of it.
+
+24
+00:01:10,000 --> 00:01:12,032
+Compare the three biggest
+
+25
+00:01:12,032 --> 00:01:14,063
+gains in the country.
+
+26
+00:01:14,063 --> 00:01:17,111
+Florida came second and California third.
+
+27
+00:01:17,111 --> 00:01:19,650
+Neither came close to Texas.
+
+28
+00:01:20,000 --> 00:01:22,256
+Now imagine running a small town.
+
+29
+00:01:22,256 --> 00:01:23,760
+A thousand new residents
+
+30
+00:01:23,760 --> 00:01:25,640
+might fill the local school.
+
+31
+00:01:25,640 --> 00:01:27,896
+In a big city the same
+
+32
+00:01:27,896 --> 00:01:29,400
+increase could barely register.
+
+33
+00:01:30,000 --> 00:01:32,937
+To compare the pace of growth, divide
+
+34
+00:01:32,937 --> 00:01:36,293
+each gain by the population at the start.
+
+35
+00:01:36,293 --> 00:01:39,650
+Multiply by a hundred to get a percentage.
+
+36
+00:01:40,000 --> 00:01:43,150
+Texas grew by 15.9 percent.
+
+37
+00:01:43,150 --> 00:01:46,300
+Utah grew by 18.4 percent.
+
+38
+00:01:46,300 --> 00:01:49,450
+The smaller state now leads the comparison.
+
+39
+00:01:50,000 --> 00:01:51,282
+Look at Idaho.
+
+40
+00:01:51,282 --> 00:01:53,845
+Its population grew by just over
+
+41
+00:01:53,845 --> 00:01:56,409
+a quarter of a million people.
+
+42
+00:01:56,409 --> 00:01:59,400
+That gain looks modest next to Texas.
+
+43
+00:02:00,000 --> 00:02:04,200
+Yet Idaho grew by 17.3 percent.
+
+44
+00:02:04,200 --> 00:02:06,825
+Utah took first place nationally,
+
+45
+00:02:06,825 --> 00:02:09,450
+Idaho second and Texas third.
+
+46
+00:02:10,000 --> 00:02:12,413
+Return to the grocery chain.
+
+47
+00:02:12,413 --> 00:02:16,273
+If you chose by growth rate alone, Idaho
+
+48
+00:02:16,273 --> 00:02:19,650
+would beat California by a wide margin.
+
+49
+00:02:20,000 --> 00:02:23,675
+Switch to the number of residents added.
+
+50
+00:02:23,675 --> 00:02:26,300
+California gained more than eight
+
+51
+00:02:26,300 --> 00:02:29,450
+times as many people as Idaho.
+
+52
+00:02:30,000 --> 00:02:33,581
+Neither chart tells you how many people live
+
+53
+00:02:33,581 --> 00:02:37,162
+within a short drive of a particular store.
+
+54
+00:02:37,162 --> 00:02:39,400
+You still need local evidence.
+
+55
+00:02:40,000 --> 00:02:41,755
+A population change also
+
+56
+00:02:41,755 --> 00:02:43,509
+leaves the cause open.
+
+57
+00:02:43,509 --> 00:02:45,264
+Births, deaths and migration
+
+58
+00:02:45,264 --> 00:02:47,457
+can all affect the total.
+
+59
+00:02:47,457 --> 00:02:49,650
+Two snapshots cannot separate them.
+
+60
+00:02:50,000 --> 00:02:52,275
+Texas added the most residents.
+
+61
+00:02:52,275 --> 00:02:53,640
+Utah grew fastest.
+
+62
+00:02:53,640 --> 00:02:56,370
+The next time a headline says
+
+63
+00:02:56,370 --> 00:02:59,100
+growth, ask what the writer measured.

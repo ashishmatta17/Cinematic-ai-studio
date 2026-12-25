@@ -143,7 +143,17 @@ export function captions(
 function stamp(ms: number) {
   return new Date(ms).toISOString().slice(11, 23).replace(".", ",");
 }
-export function voicePlan(story: Story, clips: Map<string, Clip> = new Map()) {
+export function voicePlan(
+  story: Story,
+  clips: Map<string, Clip> = new Map(),
+  slots?: number[],
+) {
+  if (
+    slots &&
+    (slots.length !== story.film.scenes.length ||
+      slots.some((n) => !Number.isSafeInteger(n) || n <= 0))
+  )
+    throw Error("Provide a positive frame count for every scene");
   const requests = story.shots.map(prepare);
   const fps = story.film.fps;
   const scenes = story.film.scenes.map((s, i) => {
@@ -153,13 +163,21 @@ export function voicePlan(story: Story, clips: Map<string, Clip> = new Map()) {
     const ms =
       clip?.durationMs ??
       Math.ceil((1000 * s.seconds) / r.request.body.voice_settings.speed);
-    const frames = Math.max(fps, Math.ceil(((ms + r.pauseMs) * fps) / 1000));
+    const frames =
+      slots?.[i] ?? Math.max(fps, Math.ceil(((ms + r.pauseMs) * fps) / 1000));
+    const available = Math.floor((frames * 1000) / fps) - r.pauseMs;
+    if (available <= 0 || (clip && clip.durationMs > available))
+      throw Error("Narration exceeds scene slot");
     return {
       ...s,
       seconds: frames / fps,
       voice: {
         audioHash: clip?.hash,
-        cues: captions(r.request.body.text, ms, clip?.alignment),
+        cues: captions(
+          r.request.body.text,
+          clip || !slots ? ms : available,
+          clip?.alignment,
+        ),
       },
     };
   });
